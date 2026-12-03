@@ -1,0 +1,16 @@
+{
+  "name": "devops-app",
+  "version": "0.1.0",
+  "description": "แอปตั้งต้นของทีมสำหรับรายวิชา DevOps",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
